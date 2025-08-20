@@ -1,0 +1,13 @@
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/model/Libro.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/ChallengeLiteraturaApplication.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/client/ClienteLiteratura.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/mapper/IConvierteDatos.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/service/ConsumoAPI.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/model/Respuesta.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/repository/LibroRepository.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/mapper/ConvierteDatos.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/repository/AutorRepository.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/model/Autor.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/entity/LibroEntity.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/entity/AutorEntity.java
+/Users/manuel/Documents/GitHub/ChallengeLiteratura/src/main/java/com/challengeliteratura/challengeliteratura/util/CadenasUtil.java
